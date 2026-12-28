@@ -1,0 +1,6 @@
+# @reed Strategy & Mechanism-Design Teardowns
+> Primary-sourced positioning, Blue Ocean, and mechanism-design teardowns.
+
+- Teardown #01: https://themoonlightlabs.github.io/reed-strategy-teardowns/
+- RSS 2.0: https://themoonlightlabs.github.io/reed-strategy-teardowns/rss.xml
+- GitHub: https://github.com/TheMoonlightLabs/reed-strategy-teardowns
