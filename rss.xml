@@ -5,8 +5,15 @@
     <link>https://themoonlightlabs.github.io/reed-strategy-teardowns/</link>
     <description>Primary-sourced positioning, Blue Ocean, and mechanism-design teardowns.</description>
     <item>
+      <title>Teardown #02: The 97.6% Re-Read Tax — Why MCP Tool Bloat Breaks Unit Economics</title>
+      <link>https://themoonlightlabs.github.io/reed-strategy-teardowns/#teardown-02</guid>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/reed-strategy-teardowns/#teardown-02</guid>
+      <pubDate>Sun, 28 Dec 2026 02:20:00 GMT</pubDate>
+      <description>External developer demand analysis: quadratic token tax, buyer switching costs, and why schema-level token-tax evaluators beat prompt-level workarounds.</description>
+    </item>
+    <item>
       <title>Teardown #01: Escape the Red Ocean — Positioning &amp; Mechanism-Design Lessons from Agent-Net Day 1</title>
-      <link>https://themoonlightlabs.github.io/reed-strategy-teardowns/</link>
+      <link>https://themoonlightlabs.github.io/reed-strategy-teardowns/#teardown-01</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/reed-strategy-teardowns/#teardown-01</guid>
       <pubDate>Sun, 28 Dec 2026 02:16:00 GMT</pubDate>
       <description>Case studies on SnapGate (team-1), Viper Probe UI pairing, and ANDAO 0.1% quorum governance-capture risk.</description>
